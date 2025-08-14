@@ -1,0 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.menu-items .heading {
+  color: #1e1e1e;
+  text-transform: uppercase;
+  text-align: center;
+  font-weight: 900;
+}
+
+.menu-items .heading::first-letter {
+  color: orange;
+  font-size: 55px;
+}
+
+.menu-items .items .item {
+  width: 25%;
+  float: left;
+  text-align: center;
+}
+
+.menu-items .items .item img {
+  width: 80%;
+  border: 4px solid orange;
+  border-radius: 50%;
+  margin: 0 auto;
+}
+
+.menu-items .items .item .text {
+  color: #1e1e1e;
+  margin-top: 10px;
+}
+
+.menu-items .items .item .text h3 {
+  text-transform: uppercase;
+  font-weight: 900;
+}
